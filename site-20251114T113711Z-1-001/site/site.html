@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fitoterapia no Brasil: O Projeto Arandu</title>
+    <link href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'fundo': '#fff0d9',
+                        'texto': '#000000',
+                        'primaria': '#d34127',
+                        'card': '#fefaf0',
+                        'verde': '#2d5016',
+                    },
+                    fontFamily: { 'sans': ['Inter', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-fundo text-texto font-sans leading-relaxed">
+    <!-- Elementos decorativos flutuantes -->
+    <div class="elementos-flutuantes">
+        <div class="elemento-flutuante">
+            <i class="fas fa-leaf text-primaria text-4xl"></i>
+        </div>
+        <div class="elemento-flutuante">
+            <i class="fas fa-seedling text-verde text-3xl"></i>
+        </div>
+        <div class="elemento-flutuante">
+            <i class="fas fa-spa text-primaria text-5xl"></i>
+        </div>
+        <div class="elemento-flutuante">
+            <i class="fas fa-feather-alt text-verde text-4xl"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="cabecalho">
+        <nav class="navegacao">
+            <a href="#inicio" class="logo">
+                <i class="fas fa-leaf mr-2 text-verde anima-flutuar"></i>Arandu
+            </a>
+            <div class="links-navegacao">
+                <a href="#sobre" class="link-nav">Sobre</a>
+                <a href="#projeto" class="link-nav">O Projeto</a>
+                <a href="#extracao" class="link-nav">Extração</a>
+                <a href="#plantas" class="link-nav">Plantas</a>
+                <a href="#produto" class="link-nav">Nosso Produto</a>
+                <a href="#linha-tempo" class="link-nav">Linha do Tempo</a>
+                <a href="#mapa" class="link-nav">Mapa</a>
+                <a href="#equipe" class="link-nav">Equipe</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="inicio" class="hero">
+            <!-- Decorações de folhas -->
+            <div class="decoracao-folha decoracao-1"></div>
+            <div class="decoracao-folha decoracao-2"></div>
+            <div class="decoracao-folha decoracao-3"></div>
+            <div class="decoracao-floral decoracao-4"></div>
+            <div class="decoracao-floral decoracao-5"></div>
+
+            <!-- Padrão de pontos -->
+            <div class="padrao-pontos"></div>
+
+            <div class="conteudo-hero anima-entrada">
+                <div class="badge-projeto">
+                    <span>PROJETO DE PESQUISA CIENTÍFICA</span>
+                </div>
+                <h1 class="titulo-hero">Arandu</h1>
+                <h2 class="subtitulo-hero">Sentir o tempo, curar a vida.</h2>
+                <p class="descricao-hero">
+                    Um projeto sobre a aplicação de plantas medicinais brasileiras na elaboração de óleos essenciais,
+                    unindo sustentabilidade e cultura.
+                </p>
+                <div class="botoes-hero">
+                    <a href="#plantas" class="botao botao-primario">
+                        <i class="fas fa-leaf mr-2"></i>Explore as Plantas
+                    </a>
+                    <a href="#linha-tempo" class="botao botao-secundario">
+                        <i class="fas fa-history mr-2"></i>Conheça o Projeto
+                    </a>
+                </div>
+            </div>
+
+            <!-- Scroll indicator -->
+            <div class="indicador-scroll">
+                <a href="#sobre" class="link-scroll">
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Resumo Expandido -->
+        <section id="sobre" class="secao">
+            <!-- Divisor de onda -->
+            <div class="divisor-onda">
+                <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                    <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill" fill="#fefaf0"></path>
+                </svg>
+            </div>
+
+            <div class="container grid-cols-2">
+                <div>
+                    <h2 class="titulo-secao">Ciência, Natureza e Responsabilidade Social</h2>
+                    <p class="texto-destaque mb-6">
+                        O projeto Arandu visa produzir óleos medicinais a partir de plantas nativas, promovendo o uso
+                        sustentável dos recursos naturais e valorizando a biodiversidade da região.
+                    </p>
+                    <p class="mb-6">
+                        A iniciativa envolve a identificação, o cultivo e o processamento de espécies vegetais
+                        conhecidas por suas propriedades terapêuticas, com foco especial nas plantas medicinais
+                        brasileiras.
+                    </p>
+                    <p class="mb-8">
+                        Buscamos estimular a pesquisa científica, contribuir para a preservação ambiental e fortalecer a
+                        economia local, unindo conhecimento tradicional e ciência para melhorar a qualidade de vida.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6 mt-10">
+                        <div class="card card-hover">
+                            <div class="icone-card">
+                                <i class="fas fa-seedling text-verde text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="titulo-card">Cultivo Sustentável</h3>
+                                <p class="texto-card">Respeito aos ciclos naturais e preservação das espécies</p>
+                            </div>
+                        </div>
+                        <div class="card card-hover">
+                            <div class="icone-card">
+                                <i class="fas fa-flask text-verde text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="titulo-card">Pesquisa Científica</h3>
+                                <p class="texto-card">Análise e validação das propriedades medicinais</p>
+                            </div>
+                        </div>
+                        <div class="card card-hover">
+                            <div class="icone-card">
+                                <i class="fas fa-hand-holding-heart text-verde text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="titulo-card">Bem-estar Comunitário</h3>
+                                <p class="texto-card">Promoção da saúde e valorização cultural</p>
+                            </div>
+                        </div>
+                        <div class="card card-hover">
+                            <div class="icone-card">
+                                <i class="fas fa-recycle text-verde text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="titulo-card">Economia Circular</h3>
+                                <p class="texto-card">Produção responsável e impacto social positivo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LOGO -->
+                <div class="container-logo">
+                    <div class="wrapper-logo">
+                        <img src="https://i.postimg.cc/K8bxpS0j/logo.png" alt="Logo do Projeto Arandu" class="imagem-logo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- O Projeto Arandu -->
+        <section id="projeto" class="secao fundo-card">
+            <div class="container grid-cols-2">
+                <!-- Imagens das ODS -->
+                <div class="galeria-imagens ordem-lg-ultima">
+                    <div class="card-imagem">
+                        <img src="https://i.postimg.cc/mDbMN5HP/ods-3.png" alt="ODS 3 - Saúde e Bem-Estar" class="imagem">
+                    </div>
+                    <div class="card-imagem">
+                        <img src="https://i.postimg.cc/Y2dN8M8t/ods-12.png" alt="ODS 12 - Consumo e Produção Responsáveis" class="imagem">
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="titulo-secao">Unindo o Norte e o Sul do Brasil</h2>
+                    <p class="texto-destaque mb-6">
+                        O "Arandu" busca expandir o conhecimento sobre o uso de plantas medicinais indígenas e nativas
+                        de Santa Catarina, como Guarapuvu, Erva-baleeira e Mulungu, e também plantas amazônicas como
+                        Pracaxi e Copaíba.
+                    </p>
+                    <p class="mb-6">
+                        Devido a limitações de equipamentos para a extração em laboratório, o projeto foca em estudos
+                        teóricos e no incentivo ao cultivo dessas espécies, promovendo a valorização cultural e
+                        ambiental.
+                    </p>
+                    <p class="mb-8">
+                        Nossa abordagem está alinhada aos Objetivos de Desenvolvimento Sustentável (ODS) 3 (Saúde e
+                        Bem-Estar) e 12 (Consumo e Produção Responsáveis), contribuindo para um futuro mais saudável e
+                        sustentável.
+                    </p>
+
+                    <div class="card-citacao">
+                        <div class="conteudo-citacao">
+                            <i class="fas fa-quote-left text-primaria text-2xl mr-4 mt-1"></i>
+                            <div>
+                                <p class="titulo-citacao">Nosso Compromisso:</p>
+                                <p class="texto-citacao">"Valorizar o conhecimento tradicional, promover a pesquisa científica e fomentar o uso sustentável da biodiversidade brasileira."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Extração de Óleos Essenciais -->
+        <section id="extracao" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Como Funciona a Extração de Óleos Essenciais</h2>
+                <p class="descricao-secao">
+                    Conheça os métodos utilizados para extrair os compostos aromáticos das plantas medicinais
+                </p>
+
+                <div class="grid-cols-2">
+                    <div>
+                        <h3 class="subtitulo-extracao">O Processo de Extração</h3>
+                        <p class="texto-destaque mb-6">
+                            A extração de óleos essenciais funciona separando os compostos aromáticos voláteis presentes nas plantas.
+                        </p>
+                        <p class="mb-6">
+                            O método mais comum é a <strong>destilação por arraste de vapor</strong>, em que o vapor atravessa o material vegetal, carrega as moléculas aromáticas e depois é condensado, separando água e óleo.
+                        </p>
+                        <p class="mb-6">
+                            Também podem ser usados outros métodos como a <strong>prensagem a frio</strong> (para cascas de frutas cítricas) e a <strong>extração por solventes ou CO₂ supercrítico</strong>, que dissolvem os compostos e depois são removidos.
+                        </p>
+                        <p class="mb-8">
+                            O processo, no geral, envolve quebrar estruturas da planta, liberar os compostos voláteis e isolá-los de forma pura e concentrada.
+                        </p>
+
+                        <div class="grid grid-cols-2 gap-6 mt-10">
+                            <div class="card card-hover">
+                                <div class="icone-card">
+                                    <i class="fas fa-fire text-verde text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="titulo-card">Destilação a Vapor</h3>
+                                    <p class="texto-card">Método mais tradicional e amplamente utilizado</p>
+                                </div>
+                            </div>
+                            <div class="card card-hover">
+                                <div class="icone-card">
+                                    <i class="fas fa-snowflake text-verde text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="titulo-card">Prensagem a Frio</h3>
+                                    <p class="texto-card">Ideal para cascas de frutas cítricas</p>
+                                </div>
+                            </div>
+                            <div class="card card-hover">
+                                <div class="icone-card">
+                                    <i class="fas fa-flask text-verde text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="titulo-card">Extração por Solventes</h3>
+                                    <p class="texto-card">Utiliza compostos para dissolver os óleos</p>
+                                </div>
+                            </div>
+                            <div class="card card-hover">
+                                <div class="icone-card">
+                                    <i class="fas fa-atom text-verde text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="titulo-card">CO₂ Supercrítico</h3>
+                                    <p class="texto-card">Tecnologia avançada e de alta pureza</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Imagem da Destilação -->
+                    <div class="container-imagem-extracao">
+                        <div class="wrapper-imagem-extracao">
+                            <img src="https://i.postimg.cc/Y0PV1yhC/destilacao.jpg" alt="Processo de destilação de óleos essenciais" class="imagem-extracao">
+                            <div class="legenda-imagem">
+                                <i class="fas fa-info-circle mr-2"></i>
+                                Processo de destilação por arraste de vapor
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria Interativa de Plantas -->
+        <section id="plantas" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Galeria Interativa de Plantas</h2>
+                <p class="descricao-secao">
+                    Explore nossa coleção de plantas medicinais. Filtre por região ou use a busca para encontrar plantas
+                    específicas.
+                </p>
+
+                <!-- Filtros -->
+                <div class="filtros">
+                    <button class="botao-filtro ativo" data-filtro="todos">
+                        <i class="fas fa-layer-group mr-2"></i>Todas as Plantas
+                    </button>
+                    <button class="botao-filtro" data-filtro="amazonia">
+                        <i class="fas fa-tree mr-2"></i>Amazônia
+                    </button>
+                    <button class="botao-filtro" data-filtro="santa-catarina">
+                        <i class="fas fa-mountain mr-2"></i>Santa Catarina
+                    </button>
+                </div>
+
+                <!-- Barra de busca -->
+                <div class="container-busca">
+                    <div class="caixa-busca">
+                        <input type="text" id="busca-plantas" placeholder="Buscar plantas por nome ou propriedade..." class="input-busca">
+                        <i class="fas fa-search icone-busca"></i>
+                    </div>
+                </div>
+
+                <!-- Galeria de Plantas -->
+                <div id="galeria-plantas" class="grid-plantas">
+                    <!-- As plantas serão carregadas aqui pelo JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Nosso Produto -->
+        <section id="produto" class="secao fundo-card">
+            <div class="container">
+                <h2 class="titulo-secao">Nosso Produto</h2>
+                <p class="descricao-secao">
+                    Conheça o kit de óleos essenciais desenvolvido com as plantas medicinais estudadas no projeto Arandu
+                </p>
+
+                <div class="grid-cols-2">
+                    <div>
+                        <h3 class="subtitulo-produto">Kit Arandu - Essência da Floresta</h3>
+                        <p class="texto-destaque mb-6">
+                            Após meses de pesquisa e desenvolvimento, apresentamos com orgulho nosso kit exclusivo de óleos essenciais, 
+                            produzido com as plantas medicinais mais promissoras estudadas no projeto.
+                        </p>
+                        
+                        <div class="caracteristicas-produto">
+                            <div class="caracteristica-item">
+                                <i class="fas fa-check-circle text-verde mr-3"></i>
+                                <span>100% natural e puro</span>
+                            </div>
+                            <div class="caracteristica-item">
+                                <i class="fas fa-check-circle text-verde mr-3"></i>
+                                <span>Extraído de forma sustentável</span>
+                            </div>
+                            <div class="caracteristica-item">
+                                <i class="fas fa-check-circle text-verde mr-3"></i>
+                                <span>Plantas nativas brasileiras</span>
+                            </div>
+                            <div class="caracteristica-item">
+                                <i class="fas fa-check-circle text-verde mr-3"></i>
+                                <span>Embalagem ecológica</span>
+                            </div>
+                        </div>
+
+                        <div class="composicao-produto mt-8">
+                            <h4 class="titulo-composicao">Composição do Kit:</h4>
+                            <div class="grid grid-cols-2 gap-4 mt-4">
+                                <div class="ingrediente-item">
+                                    <i class="fas fa-leaf text-primaria mr-2"></i>
+                                    <span>Óleo de Copaíba</span>
+                                </div>
+                                <div class="ingrediente-item">
+                                    <i class="fas fa-leaf text-primaria mr-2"></i>
+                                    <span>Óleo de Pracaxi</span>
+                                </div>
+                                <div class="ingrediente-item">
+                                    <i class="fas fa-leaf text-primaria mr-2"></i>
+                                    <span>Óleo de Erva-baleeira</span>
+                                </div>
+                                <div class="ingrediente-item">
+                                    <i class="fas fa-leaf text-primaria mr-2"></i>
+                                    <span>Óleo de Mulungu</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="beneficios-produto mt-8">
+                            <h4 class="titulo-beneficios">Benefícios:</h4>
+                            <ul class="lista-beneficios">
+                                <li>Propriedades anti-inflamatórias e analgésicas</li>
+                                <li>Ação calmante e relaxante</li>
+                                <li>Hidratação profunda da pele</li>
+                                <li>Aromaterapia natural</li>
+                                <li>Uso versátil em massagens e difusores</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Galeria do Produto -->
+                    <div class="galeria-produto">
+                        <div class="imagem-produto-destaque">
+                            <img src="https://i.postimg.cc/C17z79Tz/k.png" alt="Kit de óleos essenciais Arandu" class="imagem-destaque">
+                            <div class="badge-novo">Novo</div>
+                        </div>
+                        <div class="grid-imagens-produto">
+                            <div class="imagem-produto-mini">
+                                <img src="https://i.postimg.cc/pV0mFNBv/k-1.png" alt="Detalhe do kit de óleos essenciais" class="imagem-mini">
+                            </div>
+                            <div class="imagem-produto-mini">
+                                <img src="https://i.postimg.cc/C17z79Tz/k.png" alt="Kit de óleos essenciais - vista frontal" class="imagem-mini">
+                            </div>
+                        </div>
+                        
+                        <div class="info-preco mt-6">
+                            <div class="preco-produto">R$ 50,00</div>
+                            <div class="parcelamento">por unidade</div>
+                        </div>
+
+                        <button class="botao-comprar mt-6">
+                            <i class="fas fa-shopping-cart mr-2"></i>
+                            Adquirir Kit
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mapa Interativo das Espécies -->
+        <section id="mapa" class="secao">
+            <div class="container">
+                <h2 class="titulo-secao">Distribuição Geográfica das Espécies</h2>
+                <p class="descricao-secao">
+                    Explore no mapa onde cada uma das plantas estudadas no projeto é encontrada naturalmente no Brasil.
+                </p>
+
+                <div class="container-mapa">
+                    <div class="mapa-brasil">
+                        <!-- Área da Amazônia -->
+                        <div class="regiao amazonia"></div>
+                        <div class="rotulo-mapa rotulo-amazonia">Amazônia</div>
+
+                        <!-- Área de Santa Catarina -->
+                        <div class="regiao santa-catarina"></div>
+                        <div class="rotulo-mapa rotulo-sc">Santa Catarina</div>
+
+                        <!-- Pontos no mapa -->
+                        <div class="ponto-mapa" style="top: 35%; left: 30%;" data-planta="Copaíba">
+                            <div class="tooltip-mapa">Copaíba - Amazônia</div>
+                        </div>
+                        <div class="ponto-mapa" style="top: 40%; left: 25%;" data-planta="Pracaxi">
+                            <div class="tooltip-mapa">Pracaxi - Amazônia</div>
+                        </div>
+                        <div class="ponto-mapa" style="top: 70%; left: 60%;" data-planta="Guarapuvu">
+                            <div class="tooltip-mapa">Guarapuvu - Santa Catarina</div>
+                        </div>
+                        <div class="ponto-mapa" style="top: 68%; left: 58%;" data-planta="Erva-baleeira">
+                            <div class="tooltip-mapa">Erva-baleeira - Santa Catarina</div>
+                        </div>
+                        <div class="ponto-mapa" style="top: 65%; left: 55%;" data-planta="Mulungu">
+                            <div class="tooltip-mapa">Mulungu - Santa Catarina</div>
+                        </div>
+                    </div>
+
+                    <div id="info-mapa" class="info-mapa oculto">
+                        <h3 class="titulo-info" id="titulo-info"></h3>
+                        <p id="descricao-info" class="texto-info"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Interativa do Projeto -->
+        <section id="linha-tempo" class="secao fundo-card">
+            <div class="container-timeline">
+                <h2 class="titulo-secao">Nossa Jornada</h2>
+
+                <div class="timeline">
+                    <!-- Itens da timeline serão carregados aqui pelo JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Equipe -->
+        <section id="equipe" class="secao">
+            <div class="container-equipe">
+                <h2 class="titulo-secao">Nossa Equipe</h2>
+
+                <div class="grid-equipe">
+                    <!-- Membros da equipe serão carregados aqui pelo JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Chamada para Ação -->
+        <section class="secao-cta">
+            <!-- Elementos decorativos -->
+            <div class="decoracao-cta">
+                <div class="circulo-cta circulo-1"></div>
+                <div class="circulo-cta circulo-2"></div>
+                <div class="circulo-cta circulo-3"></div>
+            </div>
+
+            <div class="conteudo-cta">
+                <h2 class="titulo-cta">Participe do Projeto Arandu</h2>
+                <p class="texto-cta">
+                    Interessado em fitoterapia, sustentabilidade ou pesquisa científica? Entre em contato conosco para
+                    saber como colaborar.
+                </p>
+                <div class="botoes-cta">
+                    <a href="mailto:contato@projetoarandu.com" class="botao botao-claro">
+                        <i class="fas fa-envelope mr-2"></i>Entre em Contato
+                    </a>
+                    <a href="#" class="botao botao-borda">
+                        <i class="fas fa-users mr-2"></i>Siga-nos
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container-rodape">
+            <div class="grid-rodape">
+                <div>
+                    <p class="logo-rodape">
+                        <i class="fas fa-leaf mr-3 text-verde text-2xl"></i>Projeto Arandu
+                    </p>
+                    <p class="texto-rodape">Unindo tradição e ciência para promover saúde e sustentabilidade através das plantas medicinais brasileiras.</p>
+                    <div class="links-sociais">
+                        <a href="#" class="link-social"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="link-social"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="link-social"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="titulo-rodape">Links Rápidos</h3>
+                    <ul class="links-rapidos">
+                        <li><a href="#sobre" class="link-rapido">Sobre o Projeto</a></li>
+                        <li><a href="#plantas" class="link-rapido">Plantas Medicinais</a></li>
+                        <li><a href="#produto" class="link-rapido">Nosso Produto</a></li>
+                        <li><a href="#linha-tempo" class="link-rapido">Linha do Tempo</a></li>
+                        <li><a href="#mapa" class="link-rapido">Mapa Interativo</a></li>
+                        <li><a href="#equipe" class="link-rapido">Nossa Equipe</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="titulo-rodape">Contato</h3>
+                    <ul class="info-contato">
+                        <li class="item-contato">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-primaria"></i>
+                            <span>Escola SESI, Florianópolis - SC</span>
+                        </li>
+                        <li class="item-contato">
+                            <i class="fas fa-envelope mt-1 mr-3 text-primaria"></i>
+                            <span>contato@projetoarandu.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="base-rodape">
+                <p>Projeto Arandu &copy; 2025 - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
